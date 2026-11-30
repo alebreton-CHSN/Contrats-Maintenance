@@ -1,0 +1,11 @@
+[project]
+name = "agent-contrat-maintenance"
+version = "0.1.0"
+description = "Agent de suivi des contrats de maintenance pour le matériel biomédical hospitalier"
+requires-python = ">=3.12,<3.14"
+dependencies = [
+    "mistralai-agents>=1.1.2,<1.2",
+]
+
+[tool.mistralai.agents]
+entrypoint = "main:agent"
